@@ -1,0 +1,2 @@
+https://api.tomorrow.io/v4/weather/forecast
+afY6Uf37Iq3Tfl6jHSPwjwAZkfDUxrtx
