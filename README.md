@@ -19,3 +19,36 @@ Frontend: HTML, CSS, JavaScript
 
 API: OpenWeatherMap
 Deployment: GitHub
+# 🌤️ Weather Application
+
+A responsive web app that provides **real-time weather updates** for any city using the **OpenWeatherMap API**.
+
+---
+
+## 🚀 Live Demo
+👉 [Click here to view the live site](https://nehahamigi.github.io/weather-application/)
+
+---
+
+## 🧩 Features
+- Search weather by city name  
+- Displays temperature, humidity, and wind speed  
+- Simple and responsive design  
+- Integrated with OpenWeatherMap API  
+- Deployed using GitHub Pages  
+
+---
+
+## 🛠️ Technologies Used
+- **HTML5**
+- **CSS3**
+- **JavaScript (ES6)**
+- **OpenWeatherMap API**
+- **GitHub Pages**
+
+---
+
+## 📦 How to Run Locally
+1. Clone the repository  
+   ```bash
+   git clone https://github.com/Nehahamigi/weather-application.git
